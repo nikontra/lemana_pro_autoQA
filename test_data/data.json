@@ -2,5 +2,6 @@
   "URL_MAIN": "https://akson.ru/",
   "LOCATION": "Ярославль",
   "NEW_LOCATION": "Иваново",
-  "NEW_LOCATION_EN": "ivanovo"
+  "NEW_LOCATION_EN": "ivanovo",
+  "NAME_BLOCK_TECHNOLOGIES": "Стек технологий"
 }

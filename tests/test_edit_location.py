@@ -7,6 +7,7 @@ with open('test_data/data.json', 'r', encoding='utf-8') as file:
     data = json.load(file)
 
 def test_edit_location(browser):
+    """Тест проверяет, изменяется ли город и список адресов магазинов"""
     main_page = MainPage(browser, data["URL_MAIN"])
     main_page.open()
     main_page.check_location(data["LOCATION"])
